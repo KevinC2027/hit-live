@@ -574,16 +574,16 @@
     <div class="ticker" id="ticker" aria-label="Latest NFL and NBA scores">
       <div class="ticker-label"><span class="tdot" id="tickerDot" aria-hidden="true"></span>Scores</div>
       <div class="ticker-track" id="tickerChips">
-        <span class="tchip"><span class="tl">NFL</span><span class="tt">PIT 27 · DEN 5</span><span class="ts">Final</span></span>
+        <span class="tchip"><span class="tl">NFL</span><span class="tt">CAR 3 · TB 0</span><span class="ts live">1st · Live</span></span>
+        <span class="tchip"><span class="tl">NFL</span><span class="tt">NYG 34 · IND 30</span><span class="ts">Final</span></span>
+        <span class="tchip"><span class="tl">NFL</span><span class="tt">SF 20 · SEA 17</span><span class="ts">Final</span></span>
+        <span class="tchip"><span class="tl">NFL</span><span class="tt">NE 35 · LAC 10</span><span class="ts">Final</span></span>
         <span class="tchip chi"><span class="tl">NFL</span><span class="tt">CHI 39 · DET 35</span><span class="ts">Final</span></span>
-        <span class="tchip"><span class="tl">NFL</span><span class="tt">PHI 39 · DAL 38</span><span class="ts">Final</span></span>
-        <span class="tchip"><span class="tl">NFL</span><span class="tt">BUF 13 · KC 10</span><span class="ts">Final</span></span>
-        <span class="tchip"><span class="tl">NFL</span><span class="tt">LAR 26 · GB 13</span><span class="ts">Final</span></span>
-        <span class="tchip chi"><span class="tl">NBA</span><span class="tt">CHI 108 · IND 107</span><span class="ts">Final</span></span>
-        <span class="tchip"><span class="tl">NBA</span><span class="tt">ORL 116 · WAS 91</span><span class="ts">Final</span></span>
-        <span class="tchip"><span class="tl">NBA</span><span class="tt">BKN 118 · CHA 116</span><span class="ts">Final</span></span>
-        <span class="tchip"><span class="tl">NBA</span><span class="tt">MIL 119 · OKC 111</span><span class="ts">Final</span></span>
-        <span class="tchip"><span class="tl">NBA</span><span class="tt">HOU 131 · PHI 93</span><span class="ts">Final</span></span>
+        <span class="tchip"><span class="tl">NBA</span><span class="tt">DET 77 · DEN 64</span><span class="ts live">3rd · Live</span></span>
+        <span class="tchip"><span class="tl">NBA</span><span class="tt">LAL 54 · HOU 51</span><span class="ts live">Half · Live</span></span>
+        <span class="tchip"><span class="tl">NBA</span><span class="tt">MIA 124 · CLE 119</span><span class="ts">Final</span></span>
+        <span class="tchip"><span class="tl">NBA</span><span class="tt">SAS 126 · BOS 105</span><span class="ts">Final</span></span>
+        <span class="tchip"><span class="tl">NBA</span><span class="tt">LAL 103 · MEM 95</span><span class="ts">Final</span></span>
       </div>
     </div>
 
@@ -603,11 +603,10 @@
           </div>
           <div class="stage-actions">
             <a class="btn btn-accent" href="https://www.twitch.tv/1sthoodpresident" target="_blank" rel="noopener">Follow on Twitch</a>
-            <a class="btn btn-ghost" href="https://www.twitch.tv/videos/2944808027" target="_blank" rel="noopener">Watch the latest VOD</a>
             <a class="btn btn-ghost" href="https://discord.gg/EMGt27Pej" target="_blank" rel="noopener">Join the Dojo Discord</a>
           </div>
         </div>
-        <p class="stage-tag" style="margin:14px 0 0">Latest transmission (Sun, Nov 29 evening) is in the books — 5:40–7:29 PM CT, 1h 49m in Leonida, avg 3 viewers, max 6, 6 unique viewers, 2 unique chatters, 0 new followers, 15 live views, 3 clips cut — the VOD is linked with the buttons above (expires ~Dec 6). Next up: <strong>Mon, Nov 30, 4:00–6:00 PM CT</strong>.</p>
+        <p class="stage-tag" style="margin:14px 0 0">Latest transmission (Mon, Nov 30 evening) is in the books — “Hood President: GTA VI | Field Training,” ~5:43–~7:32 PM CT, VOD runtime 1:49:22. Finals are <strong>pending</strong> — average viewers, max viewers, unique viewers, unique chatters, and new followers are all awaiting the Twitch summary email, which had not arrived as of 7:45 PM CT. Tonight's VOD link is pending — not yet known. Next up: <strong>Tue, Dec 1, 4:00–6:00 PM CT</strong>.</p>
       </div>
     </header>
 
@@ -691,7 +690,7 @@
       <div class="wrap">
         <div class="scores-head">
           <h2>Scoreboard <span class="thin">NFL · NBA</span></h2>
-          <p class="scores-updated" id="scoresUpdated">Sun, Nov 29, 2026 · <strong>Updated ~7:35 PM CT</strong> — Sunday-evening snapshot, Nov 29: all five NBA finals from Sat Nov 28 are in — the Bulls edge the Pacers by one — plus the NFL Week 12 finals through Friday (no NFL games Sat Nov 28). Sunday's slate is below. Scores refresh live from ESPN every 30 seconds while the page is open.</p>
+          <p class="scores-updated" id="scoresUpdated">Mon, Nov 30, 2026 · <strong>Updated ~7:45 PM CT</strong> — Monday-evening snapshot, Nov 30: NFL Week 12 finals from Sun Nov 29 are in, Monday Night Football is underway (Panthers 3, Buccaneers 0, 1st quarter as of ~7:44 PM CT), plus NBA finals from Sun Nov 29 and tonight's games in progress. Scores refresh live from ESPN every 30 seconds while the page is open.</p>
         </div>
         <div class="scores-filters" role="tablist" aria-label="Filter scores by league">
           <button class="tab" type="button" data-score-filter="all" aria-selected="true">All scores</button>
@@ -700,26 +699,49 @@
         </div>
         <div class="scores-grid">
           <div class="league-card" data-league="nfl">
-            <h3>NFL <span class="wk" id="nflWk">Week 12 · Finals through Fri Nov 27</span></h3>
+            <h3>NFL <span class="wk" id="nflWk">Week 12 · Snapshot Mon Nov 30 ~7:45 PM CT</span></h3>
             <ul class="game-list" id="nflGames">
-              <li><span class="teams"><span class="win">Pittsburgh Steelers</span> def. Denver Broncos</span><span class="score">27–5</span><span class="note">Week 12 final — Fri Nov 27.</span></li>
+              <li class="live"><span class="teams"><span class="win">Carolina Panthers</span> lead Tampa Bay Buccaneers<span class="live-tag">LIVE · 1st quarter</span></span><span class="score">3–0</span><span class="note">Monday Night Football — as of ~7:44 PM CT, Mon Nov 30.</span></li>
+              <li><span class="teams"><span class="win">New York Giants</span> def. Indianapolis Colts</span><span class="score">34–30</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Minnesota Vikings</span> def. Atlanta Falcons</span><span class="score">28–14</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Jacksonville Jaguars</span> def. Tennessee Titans</span><span class="score">37–20</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Houston Texans</span> def. Baltimore Ravens</span><span class="score">26–23</span><span class="note">Week 12 final (OT) — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Cincinnati Bengals</span> def. New Orleans Saints</span><span class="score">19–9</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">New York Jets</span> def. Miami Dolphins</span><span class="score">23–12</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">New England Patriots</span> def. Los Angeles Chargers</span><span class="score">35–10</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">San Francisco 49ers</span> def. Seattle Seahawks</span><span class="score">20–17</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Washington Commanders</span> def. Arizona Cardinals</span><span class="score">27–17</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Las Vegas Raiders</span> def. Cleveland Browns</span><span class="score">16–13</span><span class="note">Week 12 final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Los Angeles Rams</span> def. Green Bay Packers</span><span class="score">26–13</span><span class="note">Week 12 final — Wed Nov 25.</span></li>
               <li class="chi"><span class="teams"><span class="win">Chicago Bears</span> def. Detroit Lions</span><span class="score">39–35</span><span class="note">Thanksgiving final — Thu Nov 26.</span></li>
               <li><span class="teams"><span class="win">Philadelphia Eagles</span> def. Dallas Cowboys</span><span class="score">39–38</span><span class="note">Thanksgiving final — Thu Nov 26.</span></li>
               <li><span class="teams"><span class="win">Buffalo Bills</span> def. Kansas City Chiefs</span><span class="score">13–10</span><span class="note">Thanksgiving final — Thu Nov 26.</span></li>
-              <li><span class="teams"><span class="win">Los Angeles Rams</span> def. Green Bay Packers</span><span class="score">26–13</span><span class="note">Week 12 — Wednesday final (Nov 25).</span></li>
+              <li><span class="teams"><span class="win">Pittsburgh Steelers</span> def. Denver Broncos</span><span class="score">27–5</span><span class="note">Week 12 final — Fri Nov 27.</span></li>
             </ul>
-            <p class="scores-next"><strong>No NFL games Sat Nov 28.</strong> Sunday Nov 29 slate (Sunday-evening snapshot): Saints at Bengals, Giants at Colts, Jets at Dolphins, Falcons at Vikings, Titans at Jaguars, Ravens at Texans — noon CT · Patriots at Chargers 3:05 PM · Commanders at Cardinals, Seahawks at 49ers 3:25 PM · Raiders at Browns 7:20 PM. Mon Nov 30: Panthers at Buccaneers, 7:15 PM.</p>
+            <p class="scores-next"><strong>Monday Night Football is live:</strong> Panthers 3, Buccaneers 0 in the 1st quarter (as of ~7:44 PM CT). All Sun Nov 29 Week 12 finals are in above, alongside the earlier Week 12 finals.</p>
           </div>
           <div class="league-card" data-league="nba">
-            <h3>NBA <span class="wk" id="nbaWk">Sat, Nov 28 · Finals</span></h3>
+            <h3>NBA <span class="wk" id="nbaWk">Snapshot Mon Nov 30 ~7:45 PM CT</span></h3>
             <ul class="game-list" id="nbaGames">
-              <li><span class="teams"><span class="win">Orlando Magic</span> def. Washington Wizards</span><span class="score">116–91</span></li>
-              <li><span class="teams"><span class="win">Brooklyn Nets</span> def. Charlotte Hornets</span><span class="score">118–116</span></li>
-              <li class="chi"><span class="teams"><span class="win">Chicago Bulls</span> def. Indiana Pacers</span><span class="score">108–107</span></li>
-              <li><span class="teams"><span class="win">Milwaukee Bucks</span> def. Oklahoma City Thunder</span><span class="score">119–111</span></li>
-              <li><span class="teams"><span class="win">Houston Rockets</span> def. Philadelphia 76ers</span><span class="score">131–93</span></li>
+              <li class="live"><span class="teams"><span class="win">Detroit Pistons</span> lead Denver Nuggets<span class="live-tag">LIVE · 3rd</span></span><span class="score">77–64</span><span class="note">In progress — Mon Nov 30, as of ~7:45 PM CT.</span></li>
+              <li class="live"><span class="teams"><span class="win">Charlotte Hornets</span> lead Washington Wizards<span class="live-tag">LIVE · 3rd</span></span><span class="score">89–71</span><span class="note">In progress — Mon Nov 30, as of ~7:45 PM CT.</span></li>
+              <li class="live"><span class="teams"><span class="win">Los Angeles Lakers</span> lead Houston Rockets<span class="live-tag">LIVE · Halftime</span></span><span class="score">54–51</span><span class="note">In progress — Mon Nov 30, as of ~7:45 PM CT.</span></li>
+              <li class="live"><span class="teams"><span class="win">Brooklyn Nets</span> lead Oklahoma City Thunder<span class="live-tag">LIVE · Halftime</span></span><span class="score">63–49</span><span class="note">In progress — Mon Nov 30, as of ~7:45 PM CT.</span></li>
+              <li class="live"><span class="teams"><span class="win">Dallas Mavericks</span> lead Boston Celtics<span class="live-tag">LIVE · 2nd</span></span><span class="score">32–30</span><span class="note">In progress — Mon Nov 30, as of ~7:45 PM CT.</span></li>
+              <li class="live"><span class="teams"><span class="win">Milwaukee Bucks</span> lead San Antonio Spurs<span class="live-tag">LIVE · 2nd</span></span><span class="score">53–33</span><span class="note">In progress — Mon Nov 30, as of ~7:45 PM CT.</span></li>
+              <li><span class="teams">New Orleans Pelicans at Sacramento Kings</span><span class="score">9:00 PM CT</span><span class="note">Tonight — Mon Nov 30.</span></li>
+              <li><span class="teams"><span class="win">Miami Heat</span> def. Cleveland Cavaliers</span><span class="score">124–119</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">San Antonio Spurs</span> def. Boston Celtics</span><span class="score">126–105</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Los Angeles Lakers</span> def. Memphis Grizzlies</span><span class="score">103–95</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Utah Jazz</span> def. Phoenix Suns</span><span class="score">112–105</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Toronto Raptors</span> def. Denver Nuggets</span><span class="score">118–105</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Portland Trail Blazers</span> def. New Orleans Pelicans</span><span class="score">112–109</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Atlanta Hawks</span> def. New York Knicks</span><span class="score">132–108</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Orlando Magic</span> def. Detroit Pistons</span><span class="score">108–101</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Golden State Warriors</span> def. Los Angeles Clippers</span><span class="score">105–103</span><span class="note">Final — Sun Nov 29.</span></li>
+              <li><span class="teams"><span class="win">Minnesota Timberwolves</span> def. Sacramento Kings</span><span class="score">116–98</span><span class="note">Final — Sun Nov 29.</span></li>
             </ul>
-            <p class="scores-next"><strong>All five Sat Nov 28 finals are in</strong> — the Bulls take the Pacers by a single point. Bring it to today's 4 PM stream.</p>
+            <p class="scores-next"><strong>Tonight is still rolling</strong> — six games in progress as of ~7:45 PM CT, with Pelicans at Kings still to tip at 9:00 PM CT. All ten Sun Nov 29 finals are in above.</p>
           </div>
         </div>
       </div>
@@ -865,7 +887,7 @@
       <section class="block" id="affiliate" aria-label="Road to Affiliate">
         <div class="card">
           <h2>Road to Affiliate</h2>
-          <p class="section-sub" style="margin-bottom:16px">The grind is public. Every follow and every viewer-day moves the bar — this is where things stood after the Nov 29 evening stream (Creator Dashboard checked Nov 29, ~7:35 PM CT). Still 3 of 4 — followers are the only blocker.</p>
+          <p class="section-sub" style="margin-bottom:16px">The grind is public. Every follow and every viewer-day moves the bar — this is where things stood after the Nov 30 evening stream. Followers are 14/25 on the Creator Dashboard (the dashboard number governs; the channel page/overlay shows 15). Hours are ~45.0 total, approximate and pending a dashboard check. Still 3 of 4 — followers are the only blocker.</p>
           <div class="prog">
             <div class="top"><span>Followers</span><span class="val">14 / 25</span></div>
             <div class="bar"><span style="width:56%"></span></div>
@@ -878,10 +900,10 @@
             <div class="top"><span>Best single-day average viewers (target: 3)</span><span class="val">4.0 — Nov 18</span></div>
             <div class="bar"><span class="gold" style="width:100%"></span></div>
           </div>
-          <p style="color:var(--muted);margin:4px 0 14px">Dashboard totals (Nov 29, ~7:35 PM CT): ~43.2 hours streamed, 10 days, and 5 of 4 viewer-days — all met. Viewer-days banked include Nov 18 (avg 4.0), Nov 21 (avg 3.0), Nov 22 (avg 3.0), and Mon Nov 23 (3h 24m, avg 4.0). Best single-day average is still 4.0 (Nov 18). Latest runs: Nov 24 — 3h 34m, avg 2.4 · Nov 25 stream-a-thon — 6h 36m, avg 3.0, max 6, 37 live views, 7 clips · Nov 26 late-night — 2h 1m, avg 1.7, max 7 · Nov 27 (4 PM) — 2h 29m (3:52–6:21 PM), avg 3, max 6, 4 unique viewers, 1 unique chatter, 18 live views, +0 new followers, 3 clips created · Nov 29 morning — “Field Training,” 2h 28m, avg 2.3, max 5, 3 unique viewers, 2 unique chatters, +0 new followers, 5 clips created · Nov 29 evening — 1h 49m (5:40–7:29 PM), avg 3, max 6, 6 unique viewers, 2 unique chatters, +0 new followers, 15 live views, 3 clips created. Followers are now the only requirement left.</p>
+          <p style="color:var(--muted);margin:4px 0 14px">Dashboard totals: ~45.0 hours streamed (approximate — ~43.2 hrs after the Nov 29 evening stream plus tonight's 1h 49m; pending a dashboard check), days streamed met, and 5 of 4 viewer-days — all met. Viewer-days banked include Nov 18 (avg 4.0), Nov 21 (avg 3.0), Nov 22 (avg 3.0), and Mon Nov 23 (3h 24m, avg 4.0). Best single-day average is still 4.0 (Nov 18). Latest runs: Nov 24 — 3h 34m, avg 2.4 · Nov 25 stream-a-thon — 6h 36m, avg 3.0, max 6, 37 live views, 7 clips · Nov 26 late-night — 2h 1m, avg 1.7, max 7 · Nov 27 (4 PM) — 2h 29m (3:52–6:21 PM), avg 3, max 6, 4 unique viewers, 1 unique chatter, 18 live views, +0 new followers, 3 clips created · Nov 29 morning — “Field Training,” 2h 28m, avg 2.3, max 5, 3 unique viewers, 2 unique chatters, +0 new followers, 5 clips created · Nov 29 evening — 1h 49m (5:40–7:29 PM), avg 3, max 6, 6 unique viewers, 2 unique chatters, +0 new followers, 15 live views, 3 clips created · Nov 30 evening — “Hood President: GTA VI | Field Training,” ~5:43–~7:32 PM CT, VOD runtime 1:49:22 — finals pending (average viewers, max viewers, unique viewers, unique chatters, and new followers awaiting the Twitch summary email; VOD link pending). Followers are now the only requirement left.</p>
           <aside class="aff-callout" aria-label="Affiliate status">
-            <p class="headline"><strong>3 of 4 done — hours, days &amp; viewer-days all met</strong> (~43.2 hrs · 10 days · 5/4 viewer-days).</p>
-            <p class="final">Followers are the only remaining blocker: 14 of 25 — 11 short. That 14 is the Creator Dashboard count, which governs Affiliate — the public channel page shows 15. Every other requirement is met — follows are the whole game now.</p>
+            <p class="headline"><strong>3 of 4 done — hours, days &amp; viewer-days all met</strong> (~45.0 hrs approx., pending dashboard check · days met · 5/4 viewer-days).</p>
+            <p class="final">Followers are the only remaining blocker: 14 of 25 — 11 short. That 14 is the Creator Dashboard count, which governs Affiliate — the channel page/overlay shows 15. Every other requirement is met — follows are the whole game now.</p>
           </aside>
           <a class="btn btn-accent" href="https://www.twitch.tv/1sthoodpresident" target="_blank" rel="noopener">Follow — it's free and it counts</a>
         </div>
@@ -891,9 +913,9 @@
       <section class="block" id="clips" aria-label="Top Clips">
         <div class="card">
           <h2>Top Clips</h2>
-          <p class="section-sub" style="margin-bottom:12px">Checked Nov 29, 2026 · ~7:35 PM CT — 59 GTA VI clips counted Nov 19–29.</p>
+          <p class="section-sub" style="margin-bottom:12px">Checked Nov 30, 2026 · ~7:45 PM CT — 59 GTA VI clips total. The clip monitor's 7:30 PM run tonight found no generic-titled clips and made no renames.</p>
           <ol class="kv" style="list-style:none">
-            <li><span class="k">1 · What's in the Warehouse? 📦</span><span class="v">25 views · Nov 20</span></li>
+            <li><span class="k">1 · What's in the Warehouse? 📦</span><span class="v">26 views · Nov 20</span></li>
             <li><span class="k">2 · Casual Life</span><span class="v">19 views · Nov 19</span></li>
             <li><span class="k">3 · where that rent at</span><span class="v">8 views · Nov 19</span></li>
             <li><span class="k">4 · Downtown Stroll, Rifle on Back 🔫</span><span class="v">8 views · Nov 27</span></li>
@@ -908,10 +930,12 @@
             <li><span class="k">Jason &amp; Lucia Cruise 🚗</span><span class="v">Nov 29 morning</span></li>
             <li><span class="k">Lucia's Night Crowd 🎉</span><span class="v">Nov 29 morning</span></li>
           </ul>
-          <h3 style="margin-top:16px">New from this evening's VOD — 3 clips</h3>
-          <p class="data-line">Three clips cut from Sun, Nov 29 evening (5:40–7:29 PM). Titles land in the clip monitor's next pass — no names invented here yet. <a href="https://www.twitch.tv/videos/2944808027" target="_blank" rel="noopener">Watch the VOD</a> (expires ~Dec 6)</p>
+          <h3 style="margin-top:16px">New from the Nov 29 evening VOD — 3 clips, now titled</h3>
+          <p class="data-line">All three clips cut from Sun, Nov 29 evening (5:40–7:29 PM) are now titled. <a href="https://www.twitch.tv/videos/2944808027" target="_blank" rel="noopener">Watch the VOD</a> (expires ~Dec 6)</p>
           <ul class="kv">
-            <li><span class="k">3 new clips — titles pending</span><span class="v">Nov 29 evening</span></li>
+            <li><span class="k">Gold Whip Night Cruise 🌃</span><span class="v">Nov 29 evening</span></li>
+            <li><span class="k">Victoria Lee Jewelry Hit 💎</span><span class="v">Nov 29 evening</span></li>
+            <li><span class="k">Back Room Holdup 🔫</span><span class="v">Nov 29 evening</span></li>
           </ul>
         </div>
       </section>
@@ -919,53 +943,118 @@
       <!-- ================= LEONIDA FILE ================= -->
       <section class="block" id="file" aria-label="The Leonida File">
         <h2>The Leonida File</h2>
-        <p class="section-sub">Prez's actual GTA VI stats, pulled from his own progress screens (Nov 22). The verdict from the numbers: an explorer first, a low-heat operator second — the man sells collectibles, banks his money, and has never once robbed a store.</p>
+        <p class="section-sub">Prez's actual GTA VI stats, from his own progress screens — current as of Nov 30, 2026 (GENERAL tab; Chapter 3, 100% Completion still locked). The verdict from the numbers: fencing runs the economy now — vehicles fenced is the top earner, the heat is up to 4 stars, and the money is banked, not blown.</p>
         <div class="stat-grid">
-          <div class="stat-tile"><div class="v hot">+$4,896</div><div class="k">Net position — $16,167 earned vs $11,271 spent</div></div>
-          <div class="stat-tile"><div class="v">89%</div><div class="k">Evade rate — escaped 16 of 18 times wanted</div></div>
-          <div class="stat-tile"><div class="v">27:27</div><div class="k">Longest chase — nearly half an hour, still got away</div></div>
-          <div class="stat-tile"><div class="v">2 stars</div><div class="k">Max heat ever — never hit 3 stars in 20 crimes</div></div>
-          <div class="stat-tile"><div class="v">$900</div><div class="k">Sitting in the Buckme Family Savings account</div></div>
-          <div class="stat-tile"><div class="v hot">0</div><div class="k">Robberies. Stores, lockboxes, safes — all untouched</div></div>
+          <div class="stat-tile"><div class="v hot">$253,884</div><div class="k">Total earned — Chapter 3, as of Nov 30, 2026</div></div>
+          <div class="stat-tile"><div class="v">$65,930</div><div class="k">Vehicles fenced — the top earner, ahead of task rewards ($62,300)</div></div>
+          <div class="stat-tile"><div class="v">34:43</div><div class="k">Longest wanted duration (00:34:43) — 100 times wanted, 43 escapes</div></div>
+          <div class="stat-tile"><div class="v">$99,500</div><div class="k">Buckme Family Savings account deposits</div></div>
+          <div class="stat-tile"><div class="v">65</div><div class="k">Cars stolen — 51 vehicles hotwired</div></div>
+          <div class="stat-tile"><div class="v hot">13</div><div class="k">Total deaths — only 2 arrests in the whole run</div></div>
         </div>
         <div class="grid-2">
           <div class="card">
-            <h3>Where the money comes from</h3>
-            <div class="earn-row"><span>Collectibles sold</span><div class="earn-bar"><span style="width:100%"></span></div><span class="amt">$7,700</span></div>
-            <div class="earn-row"><span>Task rewards</span><div class="earn-bar"><span style="width:55%"></span></div><span class="amt">$4,200</span></div>
-            <div class="earn-row"><span>Narcotics fenced</span><div class="earn-bar"><span style="width:41%"></span></div><span class="amt">$3,120</span></div>
-            <div class="earn-row"><span>Found in world</span><div class="earn-bar"><span style="width:4%"></span></div><span class="amt">$262</span></div>
-            <p style="color:var(--muted);margin:12px 0 0">Almost half the income is collectibles — that's map knowledge, not missions. Spending tells the same long-game story: $4,595 into weapons and mods, and $0 on ammo, armor, or explosives.</p>
+            <h3>Money made</h3>
+            <div class="earn-row"><span>Vehicles fenced</span><div class="earn-bar"><span style="width:100%"></span></div><span class="amt">$65,930</span></div>
+            <div class="earn-row"><span>Task rewards</span><div class="earn-bar"><span style="width:95%"></span></div><span class="amt">$62,300</span></div>
+            <div class="earn-row"><span>Jewelry fenced</span><div class="earn-bar"><span style="width:57%"></span></div><span class="amt">$37,550</span></div>
+            <div class="earn-row"><span>Robbery take</span><div class="earn-bar"><span style="width:45%"></span></div><span class="amt">$29,570</span></div>
+            <div class="earn-row"><span>Narcotics fenced</span><div class="earn-bar"><span style="width:34%"></span></div><span class="amt">$22,260</span></div>
+            <ul class="kv" style="margin-top:8px">
+              <li><span class="k">Total earned</span><span class="v">$253,884</span></li>
+              <li><span class="k">Found in world</span><span class="v">$16,536</span></li>
+              <li><span class="k">Collectibles sold</span><span class="v">$11,770</span></li>
+              <li><span class="k">Looting</span><span class="v">$3,170</span></li>
+              <li><span class="k">Marked bills fenced</span><span class="v">$800</span></li>
+              <li><span class="k">Muggings</span><span class="v">$318</span></li>
+              <li><span class="k">Animals sold to Bret</span><span class="v">$0</span></li>
+              <li><span class="k">Buckme Family Savings account interest</span><span class="v">$0</span></li>
+            </ul>
           </div>
+          <div class="card">
+            <h3>Finances &amp; weapons</h3>
+            <ul class="kv">
+              <li><span class="k">Total spent</span><span class="v">$113,340</span></li>
+              <li><span class="k">Buckme Family Savings account deposits</span><span class="v">$99,500</span></li>
+              <li><span class="k">Total spent on weapons &amp; equipment</span><span class="v">$27,772</span></li>
+              <li><span class="k">Weapons</span><span class="v">$18,234</span></li>
+              <li><span class="k">Weapon mods</span><span class="v">$6,801</span></li>
+              <li><span class="k">Ammo</span><span class="v">$1,267</span></li>
+              <li><span class="k">Body armor</span><span class="v">$966</span></li>
+              <li><span class="k">Explosives</span><span class="v">$504</span></li>
+              <li><span class="k">Melee weapons</span><span class="v">$0</span></li>
+              <li><span class="k">Parachutes</span><span class="v">$0</span></li>
+            </ul>
+            <p style="color:var(--muted);margin:12px 0 0">Fencing beats missions: vehicles, jewelry, and narcotics together clear task rewards — and $99,500 of it is sitting in savings.</p>
+          </div>
+        </div>
+        <div class="grid-2" style="margin-top:16px">
           <div class="card">
             <h3>Wanted &amp; heat</h3>
             <ul class="kv">
-              <li><span class="k">Crimes reported</span><span class="v">20</span></li>
-              <li><span class="k">Times wanted</span><span class="v">18</span></li>
-              <li><span class="k">Escaped from cops</span><span class="v">16</span></li>
-              <li><span class="k">Escapes — land vehicle / on foot / water</span><span class="v">8 / 7 / 1</span></li>
-              <li><span class="k">Arrests</span><span class="v">1</span></li>
-              <li><span class="k">Deaths while wanted</span><span class="v">1</span></li>
-              <li><span class="k">Partner used as decoy</span><span class="v">Never. Loyalty.</span></li>
+              <li><span class="k">Crimes reported</span><span class="v">435</span></li>
+              <li><span class="k">Times wanted</span><span class="v">100</span></li>
+              <li><span class="k">Total wanted stars gained</span><span class="v">215</span></li>
+              <li><span class="k">1-star wanted levels evaded</span><span class="v">33</span></li>
+              <li><span class="k">2-star wanted levels evaded</span><span class="v">34</span></li>
+              <li><span class="k">3-star wanted levels evaded</span><span class="v">19</span></li>
+              <li><span class="k">4-star wanted levels evaded</span><span class="v">7</span></li>
+              <li><span class="k">5-star wanted levels evaded</span><span class="v">0</span></li>
+              <li><span class="k">Longest wanted duration</span><span class="v">00:34:43</span></li>
+              <li><span class="k">Time with a 6-star wanted level</span><span class="v">00:00:00 — never 6 stars</span></li>
+              <li><span class="k">Wanted stars lost</span><span class="v">182</span></li>
+              <li><span class="k">Escaped from cops</span><span class="v">43</span></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Vehicle theft</h3>
+            <ul class="kv">
+              <li><span class="k">Cars stolen</span><span class="v">65</span></li>
+              <li><span class="k">Motorcycles stolen</span><span class="v">16</span></li>
+              <li><span class="k">Bicycles stolen</span><span class="v">4</span></li>
+              <li><span class="k">ATVs stolen</span><span class="v">4</span></li>
+              <li><span class="k">Watercraft stolen</span><span class="v">26</span></li>
+              <li><span class="k">Helicopters stolen</span><span class="v">1</span></li>
+              <li><span class="k">Planes stolen</span><span class="v">2</span></li>
+              <li><span class="k">Cop vehicles stolen</span><span class="v">1</span></li>
+              <li><span class="k">Cars jacked</span><span class="v">14</span></li>
+              <li><span class="k">Vehicles stolen by breaking in</span><span class="v">8</span></li>
+              <li><span class="k">Vehicles stolen with slim jim</span><span class="v">14</span></li>
+              <li><span class="k">Vehicles hotwired</span><span class="v">51</span></li>
             </ul>
           </div>
         </div>
-        <div class="card" style="margin-top:16px">
-          <h3>Prez's favorites — the official record</h3>
-          <div class="grid-2" style="gap:0 28px">
+        <div class="grid-2" style="margin-top:16px">
+          <div class="card">
+            <h3>Deaths &amp; losses</h3>
             <ul class="kv">
-              <li><span class="k">Radio station</span><span class="v">V-Rock</span></li>
-              <li><span class="k">Weapon</span><span class="v">Girardi ES9</span></li>
-              <li><span class="k">Ride</span><span class="v">'70 Vapid Ganado</span></li>
-              <li><span class="k">Watercraft</span><span class="v">Bombora S23 CCS</span></li>
-              <li><span class="k">Aircraft</span><span class="v">Mammoth Dodo</span></li>
+              <li><span class="k">Total arrests</span><span class="v">2</span></li>
+              <li><span class="k">Total deaths</span><span class="v">13</span></li>
+              <li><span class="k">Deaths by combat</span><span class="v">12</span></li>
+              <li><span class="k">Deaths by falling</span><span class="v">1</span></li>
+              <li><span class="k">Deaths by traffic</span><span class="v">1</span></li>
+              <li><span class="k">Deaths by explosion</span><span class="v">0</span></li>
+              <li><span class="k">Deaths by fire</span><span class="v">0</span></li>
+              <li><span class="k">Deaths by drowning</span><span class="v">0</span></li>
+              <li><span class="k">Longest fall survived</span><span class="v">24 FT</span></li>
+              <li><span class="k">Shocked by cops</span><span class="v">1</span></li>
+              <li><span class="k">Total pocket cash lost</span><span class="v">$9,951</span></li>
             </ul>
+          </div>
+          <div class="card">
+            <h3>Prez's favorites — the official record</h3>
             <ul class="kv">
-              <li><span class="k">Food / drink</span><span class="v">Quads Chips · Rainé Water</span></li>
-              <li><span class="k">Beer</span><span class="v">Pindayho</span></li>
+              <li><span class="k">Radio station</span><span class="v">V-ROCK</span></li>
+              <li><span class="k">Weapon</span><span class="v">Duke 1922</span></li>
+              <li><span class="k">Overall vehicle</span><span class="v">Maibatsu Penumbra</span></li>
+              <li><span class="k">Land vehicle</span><span class="v">Maibatsu Penumbra</span></li>
+              <li><span class="k">Watercraft</span><span class="v">Lure Predator L35P</span></li>
+              <li><span class="k">Aircraft</span><span class="v">Mammoth Dodo</span></li>
               <li><span class="k">Exercise</span><span class="v">Bench press</span></li>
-              <li><span class="k">Most visited</span><span class="v">Ammu-Nation · Coastal Auto Care</span></li>
-              <li><span class="k">Nightcap</span><span class="v">The Rusty Anchor</span></li>
+              <li><span class="k">Food</span><span class="v">Apple</span></li>
+              <li><span class="k">Drink</span><span class="v">Rainé water</span></li>
+              <li><span class="k">Alcoholic drink</span><span class="v">Pindayho beer</span></li>
+              <li><span class="k">Most visited locations</span><span class="v">Ammu-Nation / Chuck's Tackle &amp; Shot</span></li>
             </ul>
           </div>
         </div>
@@ -976,9 +1065,9 @@
         <div class="card">
           <h2>Coming Up</h2>
           <ul class="kv">
-            <li><span class="k">Mon, Nov 30, 2026</span><span class="v">GTA VI Drops campaign ends — tomorrow</span></li>
             <li><span class="k">Thu, Dec 10, 2026</span><span class="v">The Game Awards — GTA VI, 8 nominations</span></li>
             <li><span class="k">Fri, Dec 11, 2026</span><span class="v">Justice — GTA VI score album</span></li>
+            <li><span class="k">Mon, Nov 30, 2026 — ENDED</span><span class="v">GTA VI Drops campaign — ended today, Mon Nov 30</span></li>
           </ul>
         </div>
       </section>
