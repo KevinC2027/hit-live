@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
     <title>HIT Live</title>
-    <meta name="description" content="HIT Live — the home of Hood Investigation Team. Watch Hood President: GTA VI live from Vice City, talk with the Dojo, vote, predict, and play along." />
+    <meta name="description" content="HIT Live — the home of Hood Investigation Team. Watch Hood President: GTA VI live from Vice City, talk with the Dojo, and follow live NFL and NBA scores." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -23,8 +23,6 @@
         --accent-strong: #ffa07a;
         --teal: #3ec6b8;
         --gold: #f2b33d;
-        --good: #4cc06e;
-        --bad: #ff8a7a;
         --stage-bg: rgba(9, 13, 27, .62);
         --stage-surface: rgba(16, 22, 40, .88);
         --stage-ink: #fdf4e3;
@@ -79,7 +77,6 @@
       h1, h2, h3, .cond { font-family: "Barlow Condensed", "Barlow", sans-serif; letter-spacing: .01em; }
       h2 { font-size: 1.65rem; font-weight: 700; margin: 0 0 .35rem; text-transform: uppercase; }
       h3 { font-size: 1.2rem; font-weight: 600; margin: 0 0 .4rem; text-transform: uppercase; }
-      .section-sub { color: var(--muted); margin: 0 0 1rem; max-width: 62ch; }
       .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
 
       /* ---------- Stage / hero ---------- */
@@ -117,7 +114,6 @@
       .btn-accent:hover { background: var(--accent-strong); }
       .btn-ghost { background: transparent; border-color: var(--stage-line); color: var(--stage-ink); }
       .btn-ghost:hover { border-color: var(--stage-muted); }
-      .btn-ghost.on-light { border-color: var(--line); color: var(--ink); }
       .btn-teal { background: var(--teal); color: #fff; }
 
       /* ---------- Watch ---------- */
@@ -137,11 +133,6 @@
       @keyframes floatUp { from { transform: translateY(0); opacity: 0; } 12% { opacity: 1; } to { transform: translateY(-150px); opacity: 0; } }
       .player-note { color: var(--muted); font-size: .92rem; margin: 10px 0 0; }
       .player-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-      .chip-btn {
-        background: var(--surface-2); color: var(--ink); border: 1px solid var(--line);
-        border-radius: 999px; padding: 7px 14px; font-weight: 600; min-height: 40px;
-      }
-      .chip-btn:hover { border-color: var(--muted); }
 
       /* tabs */
       .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
@@ -199,116 +190,6 @@
       .hype-btn .n { color: var(--accent); margin-left: 6px; font-variant-numeric: tabular-nums; }
       .hype-btn:active { transform: scale(.97); }
 
-      /* generic grids */
-      .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-      .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-      section.block { padding: 26px 0 4px; }
-
-      /* poll / prediction */
-      .poll-opt, .pred-opt {
-        display: block; width: 100%; text-align: left; margin: 0 0 8px;
-        background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px;
-        padding: 11px 14px; font-weight: 600; min-height: 46px; position: relative; overflow: hidden;
-      }
-      .poll-opt .fill, .pred-opt .fill { position: absolute; inset: 0 auto 0 0; background: rgba(214,61,6,.16); width: 0; }
-      .poll-opt .txt, .pred-opt .txt { position: relative; display: flex; justify-content: space-between; gap: 10px; }
-      .poll-opt:disabled, .pred-opt:disabled { cursor: default; opacity: 1; color: var(--ink); }
-      .poll-opt.picked { border-color: var(--accent); }
-      .vote-note { color: var(--muted); font-size: .9rem; margin: 6px 0 0; min-height: 1.3em; }
-
-      /* community polls */
-      .num-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
-      .data-line { color: var(--muted); margin: 0 0 12px; font-size: .95rem; }
-      @media (max-width: 640px) { .num-strip { grid-template-columns: 1fr 1fr; } }
-
-      /* twitch pulse chart */
-      .pulse-list { display: flex; flex-direction: column; gap: 9px; }
-      .pulse-row { display: grid; grid-template-columns: 168px 1fr 86px; gap: 12px; align-items: center; font-weight: 600; }
-      .pulse-bar { height: 16px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-      .pulse-bar > span { display: block; height: 100%; background: var(--teal); }
-      .pulse-row:first-child .pulse-bar > span { background: var(--accent); }
-      .pulse-val { text-align: right; font-variant-numeric: tabular-nums; }
-      @media (max-width: 640px) { .pulse-row { grid-template-columns: 108px 1fr 74px; gap: 8px; font-size: .9rem; } }
-
-      /* drops badge ladder */
-      .badge-ladder { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-      .badge-ladder li { display: flex; align-items: center; gap: 10px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font-weight: 600; }
-      .badge-day { font-family: "Barlow Condensed", sans-serif; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
-      @media (max-width: 640px) { .badge-ladder { grid-template-columns: 1fr; } }
-
-      /* vice city bingo */
-      .bingo-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; }
-      .bingo-cell {
-        background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; color: var(--ink);
-        padding: 10px 7px; font-weight: 600; font-size: .86rem; line-height: 1.3; min-height: 74px;
-        display: flex; align-items: center; justify-content: center; text-align: center;
-      }
-      .bingo-cell:hover { border-color: var(--muted); }
-      .bingo-cell.marked { background: rgba(62, 198, 184, .22); border-color: var(--teal); }
-      .bingo-cell.free { border-color: var(--gold); color: var(--gold); font-family: "Barlow Condensed", sans-serif; font-size: 1.05rem; letter-spacing: .05em; }
-      .bingo-cell.win { background: rgba(242, 179, 61, .3); border-color: var(--gold); }
-      @media (max-width: 640px) { .bingo-cell { font-size: .72rem; min-height: 64px; padding: 7px 4px; } }
-
-      /* quiz */
-      .quiz-q { font-size: 1.12rem; font-weight: 600; margin: 0 0 12px; }
-      .quiz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-      .quiz-opt {
-        background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px;
-        padding: 11px 12px; font-weight: 600; text-align: left; min-height: 48px;
-      }
-      .quiz-opt .letter { color: var(--accent); font-family: "Barlow Condensed", sans-serif; font-weight: 700; margin-right: 8px; }
-      .quiz-opt.correct { border-color: var(--good); background: rgba(28,122,61,.14); }
-      .quiz-opt.wrong { border-color: var(--bad); background: rgba(179,38,30,.12); }
-      .quiz-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: .9rem; margin-bottom: 10px; font-weight: 600; }
-      .quiz-feedback { min-height: 1.4em; margin: 10px 0 0; font-weight: 600; }
-
-      /* progress */
-      .prog { margin: 0 0 14px; }
-      .prog .top { display: flex; justify-content: space-between; gap: 10px; font-weight: 600; margin-bottom: 5px; }
-      .prog .top .val { color: var(--muted); font-variant-numeric: tabular-nums; }
-      .bar { height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; border: 1px solid var(--line); }
-      .bar > span { display: block; height: 100%; background: var(--accent); }
-      .bar > span.teal { background: var(--teal); }
-      .bar > span.gold { background: var(--gold); }
-
-      /* affiliate callout */
-      .aff-callout {
-        background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px;
-        padding: 12px 16px; margin: 0 0 16px;
-      }
-      .aff-callout .headline { font-weight: 700; font-size: 1.05rem; margin: 0 0 4px; }
-      .aff-callout .headline strong { color: var(--accent-strong); }
-      .aff-callout .final { color: var(--muted); margin: 0; font-size: .94rem; }
-      .prime-steps { margin: 8px 0 12px; padding-left: 1.35em; color: var(--muted); }
-      .prime-steps li { margin: 3px 0; }
-      .prime-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-
-      /* Leonida file */
-      .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
-      .stat-tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
-      .stat-tile .v { font-family: "Barlow Condensed", sans-serif; font-size: 2rem; font-weight: 700; line-height: 1; }
-      .stat-tile .v.hot { color: var(--accent); }
-      .stat-tile .k { color: var(--muted); font-weight: 600; font-size: .9rem; margin-top: 4px; }
-      .earn-row { display: grid; grid-template-columns: 150px 1fr 74px; gap: 10px; align-items: center; margin-bottom: 10px; font-weight: 600; }
-      .earn-row .amt { text-align: right; font-variant-numeric: tabular-nums; }
-      .earn-bar { height: 14px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-      .earn-bar > span { display: block; height: 100%; background: var(--teal); }
-      .kv { list-style: none; margin: 0; padding: 0; }
-      .kv li { display: flex; justify-content: space-between; gap: 14px; padding: 8px 0; border-bottom: 1px solid var(--line); }
-      .kv li:last-child { border-bottom: 0; }
-      .kv .k { color: var(--muted); font-weight: 600; }
-      .kv .v { font-weight: 700; text-align: right; }
-
-      /* join */
-      .join-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-      .join-card {
-        display: block; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-        padding: 16px; text-decoration: none; color: var(--ink); min-height: 44px;
-      }
-      .join-card:hover { border-color: var(--accent); }
-      .join-card .name { font-family: "Barlow Condensed", sans-serif; font-size: 1.3rem; font-weight: 700; text-transform: uppercase; display: block; }
-      .join-card .handle { color: var(--muted); font-weight: 600; display: block; margin-top: 2px; overflow-wrap: anywhere; }
-      .join-card .desc { color: var(--muted); font-size: .92rem; display: block; margin-top: 6px; }
       /* ---------- Scoreboard (top) ---------- */
       .scores-top { background: var(--stage-bg); color: var(--stage-ink); border-top: 1px solid var(--stage-line); padding: 20px 0 24px; backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px); }
       .scores-head { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end; justify-content: space-between; margin-bottom: 6px; }
@@ -335,15 +216,11 @@
       .scores-next { color: var(--stage-muted); font-size: .92rem; margin: 10px 0 0; }
       .scores-next strong { color: var(--stage-ink); }
       @media (max-width: 900px) { .scores-grid { grid-template-columns: 1fr; } }
-      footer { padding: 34px 0 44px; color: var(--muted); font-size: .92rem; }
-      footer .wrap { border-top: 1px solid var(--line); padding-top: 18px; }
+      main.wrap { padding-bottom: 56px; }
 
       @media (max-width: 900px) {
         .watch-grid { grid-template-columns: 1fr; }
         .chat-frame { height: 380px; }
-        .grid-2, .grid-3, .join-grid { grid-template-columns: 1fr; }
-        .stat-grid { grid-template-columns: 1fr 1fr; }
-        .earn-row { grid-template-columns: 108px 1fr 64px; font-size: .92rem; }
       }
       /* ---------- Phone fit ---------- */
       @media (max-width: 640px) {
@@ -365,17 +242,10 @@
         .game-list .note { font-size: .82rem; }
         .card { padding: 14px; }
         .chat-frame { height: 340px; }
-        .quiz-opts { grid-template-columns: 1fr; }
-        .stat-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
-        .stat-tile { padding: 12px; }
-        .stat-tile .v { font-size: 1.55rem; }
-        .earn-row { grid-template-columns: 96px 1fr 58px; gap: 7px; font-size: .88rem; }
         .hype-bar .label { width: 100%; }
         .ocean-btn { padding: 10px 15px; font-size: .9rem; }
-        footer { padding-bottom: 92px; }
       }
       @media (max-width: 380px) {
-        .stat-grid { grid-template-columns: 1fr; }
         .scores-filters .tab { flex-basis: 100%; }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -453,7 +323,7 @@
         .tabbar a svg { width: 22px; height: 22px; }
         .tabbar a:active { color: #fff; }
         .ocean-btn { bottom: calc(80px + env(safe-area-inset-bottom)); }
-        footer { padding-bottom: 120px; }
+        main.wrap { padding-bottom: calc(118px + env(safe-area-inset-bottom)); }
       }
       @media (prefers-reduced-motion: reduce) {
         .brand .bdot.on, .ticker-label .tdot.on { animation: none; }
@@ -524,18 +394,12 @@
         .watch-grid:not(.theater) .chat-frame { height: clamp(200px, calc(100svh - 150px), 380px); }
         .watch-grid:not(.theater) .wall-list { max-height: clamp(140px, calc(100svh - 300px), 300px); }
         .card { padding: 12px; }
-        .grid-2 { grid-template-columns: 1fr 1fr; gap: 10px; }
-        .join-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-        .stat-grid { grid-template-columns: repeat(3, 1fr); gap: 9px; }
-        .quiz-opts { grid-template-columns: 1fr 1fr; }
         .hype-bar .label { width: auto; }
         .ocean-btn { min-height: 42px; padding: 9px 12px; bottom: calc(14px + env(safe-area-inset-bottom)); }
         .ocean-btn #oceanBtnText { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-        footer { padding-bottom: 44px; }
       }
       @media (orientation: landscape) and (max-height: 540px) and (max-width: 700px) {
         .watch-grid:not(.theater) { grid-template-columns: 1fr; }
-        .stat-grid { grid-template-columns: 1fr 1fr; }
       }
       @media (prefers-reduced-motion: reduce) {
         .watch-grid.theater { animation: none; }
@@ -564,10 +428,6 @@
         <nav class="topnav-links" aria-label="Sections">
           <a href="#watch">Watch</a>
           <a href="#scores">Scores</a>
-          <a href="#play">Play</a>
-          <a href="#affiliate">Affiliate</a>
-          <a href="#file">Leonida File</a>
-          <a href="#join">Join</a>
         </nav>
         <span class="topbar-sched">Wed &amp; Thu · 8–11 PM CT</span>
       </div>
@@ -709,524 +569,12 @@
         </div>
       </div>
     </section>
-
-      <!-- ================= PLAY ALONG ================= -->
-      <section class="block" id="play" aria-label="Play along">
-        <h2>Play Along</h2>
-        <p class="section-sub">The Dojo plays the whole Twitch moment, not just this channel. GTA VI is running the platform right now — here's the live board, the clip race, Wednesday's bingo card, and the calls the community makes before Prez goes live Wednesday, Dec 23 at 8 PM CT (then Thu, Dec 24, 8–11 PM CT). Thu, Dec 17 did not run — no stream, no VOD; Fri, Dec 18's morning stream moved followers to 19/25, 6 to Affiliate.</p>
-
-        <!-- Twitch pulse: what's hot platform-wide -->
-        <div class="card" style="margin-bottom:16px">
-          <h3>Twitch Pulse — GTA VI is the whole platform</h3>
-          <p class="data-line">Hours watched on Twitch, Nov 12–26 (last 14 days). GTA VI didn't just top the chart — it more than doubled everything else. Source: <a href="https://sullygnome.com/games/14" target="_blank" rel="noopener">SullyGnome</a>, fetched Nov 26, 2026.</p>
-          <div class="pulse-list">
-            <div class="pulse-row"><span class="pulse-name">Grand Theft Auto VI</span><div class="pulse-bar"><span style="width:100%"></span></div><span class="pulse-val">190.7M hrs</span></div>
-            <div class="pulse-row"><span class="pulse-name">Just Chatting</span><div class="pulse-bar"><span style="width:45%"></span></div><span class="pulse-val">85.6M hrs</span></div>
-            <div class="pulse-row"><span class="pulse-name">World of Warcraft</span><div class="pulse-bar"><span style="width:20%"></span></div><span class="pulse-val">38.1M hrs</span></div>
-            <div class="pulse-row"><span class="pulse-name">League of Legends</span><div class="pulse-bar"><span style="width:16%"></span></div><span class="pulse-val">31.2M hrs</span></div>
-            <div class="pulse-row"><span class="pulse-name">Counter-Strike</span><div class="pulse-bar"><span style="width:11%"></span></div><span class="pulse-val">20.5M hrs</span></div>
-          </div>
-          <div class="num-strip" style="margin:16px 0 0">
-            <div class="stat-tile"><div class="v hot">~3.3M</div><div class="k">Twitch peak viewers at launch — a game-category record. Trackers put it between 3.29M and 3.31M. (Streams Charts)</div></div>
-            <div class="stat-tile"><div class="v">420M</div><div class="k">Hours watched across Twitch, YouTube &amp; Kick in the first 7 days — nearly 3× the old first-week record. (GamesBeat, Nov 26)</div></div>
-            <div class="stat-tile"><div class="v">1,056</div><div class="k">Channels set a personal peak record streaming GTA VI in week one. (GamesBeat)</div></div>
-            <div class="stat-tile"><div class="v">639K</div><div class="k">Average viewers by Day 7, down from ~7.08M on release day — the launch spike is cooling fast. (Streams Charts)</div></div>
-          </div>
-        </div>
-
-        <!-- Latest numbers: the channel baseline (Dec 18, 2026) -->
-        <div class="card" style="margin-bottom:16px">
-          <h3>Latest Numbers — the channel baseline</h3>
-          <p class="data-line">Prez's own numbers, current as of Dec 18, 2026 — followers are 19/25 (6 to Affiliate) after Fri, Dec 18's off-schedule morning stream, and this is the baseline every call below is made against. Thu, Dec 17 did not run (no stream, no VOD). Latest scheduled stream was Wed, Dec 16 — “🇺🇲 🌆Hood President: GTA VI 👀 | Blicktivities 🤫🕵🏽👁️”: 2h 11m, average 2.2 viewers, max 5, 5 unique viewers, 2 chatters, +0 new followers. Went live early ~6:01 PM CT, ended early ~8:06 PM CT, raid out to bootlegd (GTA VI), party of 1 carried. VOD duration 2:10:07. Recent form: Tue, Dec 15 — “Vice City, We Outside 🌆” ran 2h 10m, avg 2.4 viewers, max 5, 5 unique viewers, 2 chatters, +0 new followers, raid out to cozytoastyghosty (party of 1 carried); Mon, Dec 14 ran 2h 6m, avg 3.9 viewers, max 8.</p>
-          <div class="num-strip" style="margin-bottom:0">
-            <div class="stat-tile"><div class="v hot">19/25</div><div class="k">Followers on the channel page About panel (verified Dec 18) — 6 to go to 25.</div></div>
-            <div class="stat-tile"><div class="v">Met</div><div class="k">Viewer-days requirement — 4 of 4 banked, 5 in the window. Followers are the only Affiliate blocker left.</div></div>
-            <div class="stat-tile"><div class="v">5.0</div><div class="k">Best single-day average viewers (Dec 2 &amp; Dec 6) — the mark the next stream (Wed, Dec 23, 8–11 PM CT) is chasing.</div></div>
-            <div class="stat-tile"><div class="v">114</div><div class="k">GTA VI clips on the channel (Dec 16 recount, up 1 from 113; no new clips Dec 17). Top clip: “What's in the Warehouse? 📦” — 28 views (Dec 16 figure). Newest: “Somebody Overcooked the Ride 🔥” (Dec 16) — 6 views.</div></div>
-          </div>
-        </div>
-
-        <div class="grid-2" style="margin-bottom:16px">
-          <!-- Next stream's first move -->
-          <div class="card" data-cpoll>
-            <h3>Wednesday's First Move — the Dojo calls it</h3>
-            <p class="data-line">The zero-robbery era is over: total robbery take is $29,570 and jewelry fenced is $37,550 — and vehicles fenced ($65,930) is now the run's top earner, ahead of task rewards. Prez is in Chapter 3. What's the first move Wednesday, Dec 23 at 8 PM?</p>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Store hit — keep the robbery run going</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Fence run — move cars, stack the cash</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Story mission — push Chapter 3</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Pure chaos — see how fast the cops come</span><span class="pct"></span></span></button>
-            <p class="vote-note cpoll-note">Tap one to cast your vote — votes close when Wednesday's Dec 23 stream starts at 8 PM CT, and the winning call opens the stream.</p>
-          </div>
-
-          <!-- Next stream's heat check -->
-          <div class="card" data-cpoll>
-            <h3>Wednesday's Heat Check — how hot does it get?</h3>
-            <p class="data-line">The old low-star ceiling is long gone: Prez has been wanted 100 times, evaded 4-star levels 7 times, and escaped from cops 43 times — but he has never evaded 5 stars and never seen 6. How hot does Wednesday run?</p>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>3 stars max — a quiet night</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>4 stars — the usual Leonida weather</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>First 5-star evasion — history on Wednesday</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Clean run — no stars at all</span><span class="pct"></span></span></button>
-            <p class="vote-note cpoll-note">Tap one to lock your call — votes close when Wednesday's Dec 23 stream starts at 8 PM CT. Longest wanted stretch so far is 34:43.</p>
-          </div>
-        </div>
-
-        <!-- Next stream's average viewers -->
-        <div class="card" data-cpoll style="margin-bottom:16px">
-          <h3>Wednesday's Average Viewers — call the number</h3>
-          <p class="data-line">Recent form: Dec 6 averaged 5.0 — tied with Dec 2 for the best single-day average yet. Dec 14 averaged 3.9 (2h 6m, max 8), Dec 15 averaged 2.4 (2h 10m, max 5, 5 unique viewers, 2 chatters, +0 new followers, raid out to cozytoastyghosty, party of 1), and the latest run, Dec 16, averaged 2.2 (2h 11m, max 5, 5 unique viewers, 2 chatters, +0 new followers, raid out to bootlegd, party of 1). Where does Wednesday land?</p>
-          <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Under 3.0 — a slow build</span><span class="pct"></span></span></button>
-          <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Right at 3.0 — the usual crowd</span><span class="pct"></span></span></button>
-          <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Above 3.0 — the room grows</span><span class="pct"></span></span></button>
-          <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>New best — past the 5.0 mark</span><span class="pct"></span></span></button>
-          <p class="vote-note cpoll-note">Tap one to cast your vote — votes close when Wednesday's Dec 23 stream starts at 8 PM CT. Best single-day average so far is 5.0.</p>
-        </div>
-
-        <div class="grid-2">
-          <!-- Clip Board: GTA VI clip race (Drops campaign ended Nov 30) -->
-          <div class="card">
-            <h3>The Clip Board — beat the Warehouse</h3>
-            <p class="data-line">The GTA VI Twitch Drops campaign (Nov 18–30) has ended — the race now is clips. No new clips Dec 17, so the total stays <strong>114 GTA VI clips</strong> from the Dec 16 recount (Twitch displays no total; up 1 from 113 — one new Dec 16 clip), and the top spot hasn't moved since Nov 20. The next stream, Wed, Dec 23, 8–11 PM CT, is the next chance to cut the one that passes it.</p>
-            <ul class="kv">
-              <li><span class="k">Top clip — “What's in the Warehouse? 📦” (Nov 20)</span><span class="v">28 views · Dec 16 figure</span></li>
-              <li><span class="k">Newest clip — “Somebody Overcooked the Ride 🔥”</span><span class="v">6 views · Dec 16</span></li>
-              <li><span class="k">Dec 15 clips — “Deal Went Up in Flames 🔥” + “Elevator Pitch, Hood Edition 🛗”</span><span class="v">6 + 4 views · Dec 15</span></li>
-              <li><span class="k">GTA VI clips total (Dec 16 recount)</span><span class="v">114</span></li>
-              <li><span class="k">Followers — the last Affiliate blocker</span><span class="v">19/25 · 6 to go</span></li>
-            </ul>
-            <p class="vote-note">See a moment on Wednesday? Clip it in chat — 29 views takes the crown.</p>
-          </div>
-
-          <!-- Next stream call-to-action -->
-          <div class="card">
-            <h3>Next Stream — Wed, Dec 23, 8–11 PM CT</h3>
-            <p class="data-line">“Blicktivities 🤫🕵🏽👁️” is in the books: Wed, Dec 16 ran 2h 11m, avg 2.2 viewers, max 5, 5 unique viewers, 2 chatters, +0 new followers — went live early ~6:01 PM CT, ended early ~8:06 PM CT, raid out to bootlegd (GTA VI), party of 1 carried. Before that, Tue, Dec 15 — “Vice City, We Outside 🌆” ran 2h 10m, avg 2.4, max 5, 5 unique viewers, 2 chatters, +0 new followers, raid out to cozytoastyghosty (party of 1). Thu, Dec 17 did not run — no stream, no VOD. Fri, Dec 18's morning stream moved followers to 19/25. Prez is back <strong>Wed, Dec 23, 8–11 PM CT</strong>, then <strong>Thu, Dec 24, 8–11 PM CT</strong>, then <strong>Wed, Dec 30, 8–11 PM CT</strong> and <strong>Thu, Dec 31, 8–11 PM CT</strong>. Followers sit at 19/25 — 6 to go, and followers are the only Affiliate blocker left.</p>
-            <a class="btn btn-accent" href="https://www.twitch.tv/1sthoodpresident" target="_blank" rel="noopener">Follow on Twitch — twitch.tv/1sthoodpresident</a>
-          </div>
-        </div>
-
-        <!-- Vice City Bingo -->
-        <div class="card" style="margin-top:16px">
-          <h3>Vice City Bingo — Wednesday's card</h3>
-          <p class="data-line">Built from this week's actual GTA VI moments across Twitch: Kai Cenat drove straight into Vice City's painted “Looney Tunes Tunnel” mid-chase on Nov 24, IShowSpeed found his NPC twin during his 52-hour marathon, and streamers have reported PS5s crashing mid-game (cause unconfirmed — treat those as reports, not fact). Tap a square when it happens on stream. First full line calls bingo in chat.</p>
-          <div class="bingo-grid" id="bingoGrid" role="group" aria-label="Vice City bingo card">
-            <button class="bingo-cell" type="button">Drives into the fake painted tunnel</button>
-            <button class="bingo-cell" type="button">Police chase passes 5 minutes</button>
-            <button class="bingo-cell" type="button">New follower drops in</button>
-            <button class="bingo-cell" type="button">Stream crashes</button>
-            <button class="bingo-cell" type="button">NPC twin sighting</button>
-            <button class="bingo-cell" type="button">Prez dies 3 times in a row</button>
-            <button class="bingo-cell" type="button">Raid of 3–5 rolls in</button>
-            <button class="bingo-cell" type="button">Bank robbery attempt</button>
-            <button class="bingo-cell" type="button">Same jaywalker twice</button>
-            <button class="bingo-cell" type="button">Someone gifts a sub</button>
-            <button class="bingo-cell" type="button">Getaway on foot</button>
-            <button class="bingo-cell" type="button">Chat picks the getaway car</button>
-            <button class="bingo-cell free" type="button" aria-pressed="true">FREE SPACE</button>
-            <button class="bingo-cell" type="button">Lucia takes the lead</button>
-            <button class="bingo-cell" type="button">Jason takes the lead</button>
-            <button class="bingo-cell" type="button">Wanted level cleared clean</button>
-            <button class="bingo-cell" type="button">Hype Train starts</button>
-            <button class="bingo-cell" type="button">First fail of the night</button>
-            <button class="bingo-cell" type="button">Collectible sold for cash</button>
-            <button class="bingo-cell" type="button">Drive straight into the ocean</button>
-            <button class="bingo-cell" type="button">PS5 scare — fans in chat (reported this week)</button>
-            <button class="bingo-cell" type="button">Someone clips it</button>
-            <button class="bingo-cell" type="button">Rain rolls into Vice City</button>
-            <button class="bingo-cell" type="button">Full 3-hour stream, no early end</button>
-            <button class="bingo-cell" type="button">Prez says “Vice City!”</button>
-          </div>
-          <div class="row" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px">
-            <p class="vote-note" id="bingoNote" style="margin:0">Card is live — the free space is already yours.</p>
-            <button class="chip-btn" type="button" id="bingoReset">Fresh card</button>
-          </div>
-        </div>
-
-        <div class="grid-2" style="margin-top:16px">
-          <!-- Beat the Launch prediction -->
-          <div class="card" data-cpoll>
-            <h3>Beat the Launch — the Dojo prediction</h3>
-            <p class="data-line">The debate all over Twitch: GTA VI's 14-day lead is massive (190.7M hours vs Just Chatting's 85.6M), but average viewers fell from ~7.08M on release day to ~639K by Day 7. Next check is Wednesday, Dec 23 — where does the category sit?</p>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Still #1 — and still running away with it</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Still #1 — but the gap is closing</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Just Chatting takes the crown back</span><span class="pct"></span></span></button>
-            <p class="vote-note cpoll-note">Tap one to lock your call — votes close when Wednesday's Dec 23 stream starts at 8 PM CT. Winner gets named on stream.</p>
-          </div>
-
-          <!-- You call the run -->
-          <div class="card" data-cpoll>
-            <h3>You Call the Run — Wednesday's story choice</h3>
-            <p class="data-line">GTA VI runs on two leads, Jason and Lucia, and Prez is in Chapter 3. One vote here decides how Wednesday's Dec 23, 8 PM stream opens — the winning call gets played live and logged for the Dojo.</p>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Lucia leads — loud approach</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Lucia leads — stealth approach</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Jason leads — loud approach</span><span class="pct"></span></span></button>
-            <button class="poll-opt" type="button" data-cpoll-opt><span class="fill"></span><span class="txt"><span>Jason leads — stealth approach</span><span class="pct"></span></span></button>
-            <p class="vote-note cpoll-note">Tap one to cast your vote — votes close when Wednesday's Dec 23 stream starts at 8 PM CT.</p>
-          </div>
-        </div>
-
-        <!-- TwitchCon news strip -->
-        <div class="card" style="margin-top:16px">
-          <h3>Fresh off TwitchCon San Diego (Nov 13–15)</h3>
-          <p class="data-line" style="margin-bottom:10px">Announced at TwitchCon — announced means in testing or on the way, not live yet, unless noted. Source: <a href="https://www.invenglobal.com/articles/28680/twitch-plans-five-minute-clips-and-hosting-return-at-twitchcon-san-diego-2026" target="_blank" rel="noopener">Inven Global</a>.</p>
-          <ul class="kv">
-            <li><span class="k">Hosting returns — an offline channel can feature another live stream, with one shared chat</span><span class="v">Coming later in 2026</span></li>
-            <li><span class="k">Clips stretch to 5 minutes (from 60 seconds), and short clips can be combined</span><span class="v">In development</span></li>
-            <li><span class="k">Subs, Bits, Channel Points, Polls &amp; Predictions are open without Affiliate — live since May 13, 2026</span><span class="v">Live now</span></li>
-            <li><span class="k">Stream Rewind — pause and rewind a live stream — expanding to all viewers</span><span class="v">Expanding</span></li>
-            <li><span class="k">The zero-viewer story of launch week: Ibai dropped in on a GTA VI streamer sitting at 0 viewers — the stream hit 3,243 concurrent</span><span class="v">Nov 19</span></li>
-          </ul>
-          <p class="vote-note" style="margin-top:10px">Votes and the bingo card live for your visit only — bring the results to Wednesday's Dec 23, 8 PM CT stream and hold Prez to them. Twitch numbers above are a Nov 26, 2026 snapshot from the sources named on each card; live viewership moves by the minute.</p>
-        </div>
-      </section>
-
-      <!-- ================= ROAD TO AFFILIATE ================= -->
-      <section class="block" id="affiliate" aria-label="Road to Affiliate">
-        <div class="card">
-          <h2>Road to Affiliate</h2>
-          <p class="section-sub" style="margin-bottom:16px">The grind is public. Every follow and every viewer-day moves the bar — this is where things stand after Fri, Dec 18's morning stream (Thu, Dec 17 did not run — no stream, no VOD). Followers are 19/25 on the channel page About panel (verified Dec 18) — 6 to go. Hours were ~45.0 total at the last dashboard estimate (through Dec 6), approximate and pending a recheck. Still 3 of 4 — followers are the only blocker.</p>
-          <div class="prog">
-            <div class="top"><span>Followers</span><span class="val">19 / 25</span></div>
-            <div class="bar"><span style="width:76%"></span></div>
-          </div>
-          <div class="prog">
-            <div class="top"><span>Viewer-days banked (3+ average viewers)</span><span class="val">5 / 4</span></div>
-            <div class="bar"><span class="teal" style="width:100%"></span></div>
-          </div>
-          <div class="prog">
-            <div class="top"><span>Best single-day average viewers (target: 3)</span><span class="val">5.0 — Dec 2 &amp; Dec 6</span></div>
-            <div class="bar"><span class="gold" style="width:100%"></span></div>
-          </div>
-          <p style="color:var(--muted);margin:4px 0 14px">Dashboard totals: ~45.0 hours streamed at the last estimate through Dec 6 (approximate, pending a dashboard recheck), days streamed met, and 5 of 4 viewer-days — all met. Viewer-days banked include Nov 18 (avg 4.0), Nov 21 (avg 3.0), Nov 22 (avg 3.0), and Mon Nov 23 (3h 24m, avg 4.0). Best single-day average is now 5.0 (Dec 2 and Dec 6). Latest runs: Nov 24 — 3h 34m, avg 2.4 · Nov 25 stream-a-thon — 6h 36m, avg 3.0, max 6, 37 live views, 7 clips · Nov 26 late-night — 2h 1m, avg 1.7, max 7 · Nov 27 (4 PM) — 2h 29m (3:52–6:21 PM), avg 3, max 6, 4 unique viewers, 1 unique chatter, 18 live views, +0 new followers, 3 clips created · Nov 29 morning — “Field Training,” 2h 28m, avg 2.3, max 5, 3 unique viewers, 2 unique chatters, +0 new followers, 5 clips created · Nov 29 evening — 1h 49m (5:40–7:29 PM), avg 3, max 6, 6 unique viewers, 2 unique chatters, +0 new followers, 15 live views, 3 clips created · Nov 30 evening — “Hood President: GTA VI | Field Training,” 1h 49m (~5:43–~7:32 PM CT), avg 3.6, max 7, 4 unique viewers, 4 unique chatters, +0 new followers, 6 clips created (<a href="https://www.twitch.tv/videos/2945694273" target="_blank" rel="noopener">Watch the VOD</a>, 1:49:22) · Dec 1 — 2h 27m, avg 1.7 (Twitch summary email; Creator Dashboard read 1.0), max 5, 3 unique viewers, 3 unique chatters, 20 live views, +0 new followers · Dec 2 stream-a-thon — 6h 47m (4:00–10:47 PM CT), avg 5, max 10, 9 unique viewers, 4 unique chatters, 81 live views, +0 new followers · Dec 3 — 7h 19m, avg 2, max 6, 6 unique viewers, 55 live views, +0 followers · Dec 4 morning — 5h 14m, avg 2 (dashboard; email said 2.3), max 5, 4 unique viewers, 36 live views, 5 chatters, +0 · Dec 4 evening — 1h 35m, avg 3 (dashboard; email said 3.6), max 7, 4 unique viewers, 1 chatter, +0 · Dec 5 — 2h 4m, avg 2 (dashboard; email said 2.5), max 6, 4 unique viewers, 21 live views, +0 · Dec 6 — 2h 49m, avg 5, max 8, 9 unique viewers, 2 chatters, 45 live views, +0, 1 clip. Dec 12 — “I Need Them Millions 🤑,” 2h 11m, avg 2.4, max 5, 3 unique viewers, 1 chatter, +0 new followers, raid out to RizzEmW_TheTism (1 carried). Dec 13 — “The Files Are Open 📼,” 2h 29m, avg 4.0, max 9, 6 unique viewers, 1 chatter, +0 new followers, raid out to binxieon (2 carried). Dec 14 — “When the heat is on, the President's gone 🚓,” 2h 6m (3:57–6:03 PM CT), avg 3.9, max 8, 6 unique viewers, 3 unique chatters, +0 new followers, 33 live views, 2 clips, raid out to KryticZeuz (party of 3 carried). Dec 15 — “Vice City, We Outside 🌆,” 2h 10m, avg 2.4, max 5, 5 unique viewers, 2 chatters, +0 new followers, raid out to cozytoastyghosty (party of 1 carried). Latest verified scheduled run: Dec 16 — “Blicktivities 🤫🕵🏽👁️,” 2h 11m, avg 2.2, max 5, 5 unique viewers, 2 chatters, +0 new followers, went live early ~6:01 PM CT, ended early ~8:06 PM CT, raid out to bootlegd (GTA VI, party of 1 carried), VOD 2:10:07. Thu, Dec 17 did not run — no stream, no VOD. Fri, Dec 18's morning stream moved followers to 19/25 — 6 to go. Followers are now the only requirement left.</p>
-          <aside class="aff-callout" aria-label="Affiliate status">
-            <p class="headline"><strong>3 of 4 done — hours, days &amp; viewer-days all met</strong> (~45.0 hrs approx. through Dec 6, pending dashboard recheck · days met · 5/4 viewer-days).</p>
-            <p class="final">Followers are the only remaining blocker: 19 of 25 — 6 short on the channel page count. Every other requirement is met — follows are the whole game now.</p>
-          </aside>
-          <aside class="aff-callout" aria-label="Subscribe free with Prime">
-            <p class="headline"><strong>Subscribe for FREE @ twitch.tv/prime</strong></p>
-            <p class="final">Have Amazon Prime? Your Prime sub is free for you and still supports the channel — re-tap it every month, it does not renew itself.</p>
-            <ol class="prime-steps">
-              <li>Connect Amazon + Twitch at <a href="https://www.twitch.tv/prime" target="_blank" rel="noopener">twitch.tv/prime</a></li>
-              <li>Visit <a href="https://www.twitch.tv/1sthoodpresident" target="_blank" rel="noopener">twitch.tv/1sthoodpresident</a></li>
-              <li>Tap Subscribe</li>
-              <li>Choose Use Prime Sub</li>
-              <li>Confirm — done, and thank you</li>
-            </ol>
-            <div class="prime-actions">
-              <a class="btn btn-accent" href="https://www.twitch.tv/prime" target="_blank" rel="noopener">twitch.tv/prime</a>
-              <a class="btn btn-ghost on-light" href="https://www.twitch.tv/1sthoodpresident" target="_blank" rel="noopener">twitch.tv/1sthoodpresident</a>
-            </div>
-          </aside>
-          <a class="btn btn-accent" href="https://www.twitch.tv/1sthoodpresident" target="_blank" rel="noopener">Follow — it's free and it counts</a>
-        </div>
-      </section>
-
-      <!-- ================= TOP CLIPS ================= -->
-      <section class="block" id="clips" aria-label="Top Clips">
-        <div class="card">
-          <h2>Top Clips</h2>
-          <p class="section-sub" style="margin-bottom:12px">Updated Dec 18, 2026 — 114 GTA VI clips total from the Dec 16 recount (Twitch displays no total; up 1 from 113, with one new Dec 16 clip). Top clip: “What's in the Warehouse? 📦” (Nov 20, 28 views — Dec 16 figure); runner-up “Casual Life” (Nov 19, 21 views). Newest: “Somebody Overcooked the Ride 🔥” (Dec 16, 6 views). Dec 15 clips: “Deal Went Up in Flames 🔥” (6 views) and “Elevator Pitch, Hood Edition 🛗” (4 views).</p>
-          <ol class="kv" style="list-style:none">
-            <li><span class="k">1 · What's in the Warehouse? 📦</span><span class="v">28 views · Nov 20</span></li>
-            <li><span class="k">2 · Casual Life</span><span class="v">21 views · Nov 19</span></li>
-            <li><span class="k">3 · Check-Cashing Holdup 🔫</span><span class="v">14 views · Dec 5</span></li>
-            <li><span class="k">4 · Lucia's Train Takedown 🚂</span><span class="v">12 views · Dec 1</span></li>
-            <li><span class="k">5 · Hilltop Meditation 🧘</span><span class="v">11 views · Dec 2</span></li>
-            <li><span class="k">6 · where that rent at</span><span class="v">10 views · Nov 19</span></li>
-            <li><span class="k">7 · Downtown Stroll, Rifle on Back 🔫</span><span class="v">8 views · Nov 27</span></li>
-            <li><span class="k">8 · Sunset Speedboat 🌅</span><span class="v">7 views · Nov 21</span></li>
-          </ol>
-          <h3 style="margin-top:16px">From the Nov 29 morning VOD — 5 clips</h3>
-          <p class="data-line">All five cut from Sun, Nov 29 morning — “Hood President: GTA VI | Field Training.” <a href="https://www.twitch.tv/videos/2944328175" target="_blank" rel="noopener">Watch the VOD</a></p>
-          <ul class="kv">
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/AdventurousHelpfulAnacondaRalpherZ-noFv1RMvo4dtW-vh" target="_blank" rel="noopener">Police Shootout 🔫</a></span><span class="v">Nov 29 morning</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/AwkwardSplendidFriesSaltBae-kGjfqnHmbRYf_e-S" target="_blank" rel="noopener">Jet Ski Run 🌊</a></span><span class="v">Nov 29 morning</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/CreativeDignifiedWatercressNotATK-hjwZYCG2UvnwldJV" target="_blank" rel="noopener">Sold the Ride 💰</a></span><span class="v">Nov 29 morning</span></li>
-            <li><span class="k">Jason &amp; Lucia Cruise 🚗</span><span class="v">Nov 29 morning</span></li>
-            <li><span class="k">Lucia's Night Crowd 🎉</span><span class="v">Nov 29 morning</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From the Nov 29 evening VOD — 3 clips</h3>
-          <p class="data-line">All three cut from Sun, Nov 29 evening (5:40–7:29 PM).</p>
-          <ul class="kv">
-            <li><span class="k">Gold Whip Night Cruise 🌃</span><span class="v">Nov 29 evening</span></li>
-            <li><span class="k">Victoria Lee Jewelry Hit 💎</span><span class="v">Nov 29 evening</span></li>
-            <li><span class="k">Back Room Holdup 🔫</span><span class="v">Nov 29 evening</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From the Nov 30 evening VOD — 6 clips</h3>
-          <p class="data-line">All six cut from Mon, Nov 30 evening — “Hood President: GTA VI | Field Training.” <a href="https://www.twitch.tv/videos/2945694273" target="_blank" rel="noopener">Watch the VOD</a> (1:49:22)</p>
-          <ul class="kv">
-            <li><span class="k">Junkyard Night Walk 🌙</span><span class="v">Nov 30 evening</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/OpenAntsyCourgetteYouDontSay-ID0mUr-Q88gyb_rO" target="_blank" rel="noopener">Victoria Lee Jewelry Hit 💎</a> — a separate Nov 30 clip, same title as the Nov 29 one</span><span class="v">Nov 30 evening</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/TacitRacyKittenDatBoi-AP1JLHXazPOzvmdw" target="_blank" rel="noopener">Jewelry Store Getaway 🏃</a></span><span class="v">Nov 30 evening</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/HyperObservantClipsdadOSsloth-H7JYxXOG3FTZWz1z" target="_blank" rel="noopener">Key Cloner Gallivanter 🚗</a></span><span class="v">Nov 30 evening</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/ZanyBetterSaladEagleEye-6wCm48jT41yf42eJ" target="_blank" rel="noopener">Trunk Pistol Grab 🔫</a></span><span class="v">Nov 30 evening</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/FamousKathishAsparagusKAPOW-yIXZPmCGYEnqVFp4" target="_blank" rel="noopener">Scrapyard Duffel Drop 🧳</a></span><span class="v">Nov 30 evening</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From the Dec 1 stream — 5 clips</h3>
-          <p class="data-line">All five cut from Tue, Dec 1 — “Hood President: GTA VI | Field Training.” <a href="https://www.twitch.tv/videos/2946512643" target="_blank" rel="noopener">Watch the VOD</a></p>
-          <ul class="kv">
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/SaltyAgitatedPastaMoreCowbell-VpiE_p9uhzzcdwk3" target="_blank" rel="noopener">Lucia's Train Takedown 🚂</a></span><span class="v">Dec 1</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/SassyEndearingBeaverKippa-egAcQvZzYJ4D6tZz" target="_blank" rel="noopener">Drinks With Lucia 🍹</a></span><span class="v">Dec 1</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/SolidSnappyWerewolfBCouch-ghbSl7j_5CBEbnPa" target="_blank" rel="noopener">Bank Holdup 💰</a></span><span class="v">Dec 1</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/FrozenAlluringInternAMPEnergyCherry-QoRdFu1DOTA3Zkgs" target="_blank" rel="noopener">Pawn Shop Double Hit 🔫</a></span><span class="v">Dec 1</span></li>
-            <li><span class="k"><a href="https://www.twitch.tv/1sthoodpresident/clip/LittleBoredPangolinCopyThis-3mzwziffcQRyrH_m" target="_blank" rel="noopener">Boatyard Boat Escape 🚤</a></span><span class="v">Dec 1</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From the Dec 2 stream-a-thon — 5 clips</h3>
-          <p class="data-line">All five cut from Wed, Dec 2 — the 6h 47m stream-a-thon (4:00–10:47 PM CT). Two are titled; the other three still carry the stream title.</p>
-          <ul class="kv">
-            <li><span class="k">Jason's Flamingo Phone Call 🦩</span><span class="v">Dec 2</span></li>
-            <li><span class="k">Hilltop Meditation 🧘</span><span class="v">Dec 2</span></li>
-            <li><span class="k">Still titled with the stream title</span><span class="v">Dec 2</span></li>
-            <li><span class="k">Still titled with the stream title</span><span class="v">Dec 2</span></li>
-            <li><span class="k">Still titled with the stream title</span><span class="v">Dec 2</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 3 — 9 clips</h3>
-          <p class="data-line">All nine cut from Thu, Dec 3.</p>
-          <ul class="kv">
-            <li><span class="k">🔥🔥🔥 (clipped by keysgotdakeys)</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Marked Bills Grab 💰</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Scuba Infiltration 🤿</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Sunset Boat Escape 🚤</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Lucia's Club Takedown 👊</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Backyard Standoff 😤</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Lucia Gets Fired Up 🔥</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Neon Street Dance Party 💃</span><span class="v">Dec 3</span></li>
-            <li><span class="k">Parking Lot Car Hunt 🚗</span><span class="v">Dec 3</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 4 — 10 clips</h3>
-          <p class="data-line">All ten cut from Fri, Dec 4 — the morning and evening streams.</p>
-          <ul class="kv">
-            <li><span class="k">Stunt Jump Getaway 🏎️</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Bridge Getaway Run 🏎️</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Office Hit Shootout 🔫</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Duffel Bag Hit Prep 🎒</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Wellness Circle Chaos 🧘</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Celerica Truth Exchange</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Lucia's Curtain Chat 💬</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Lucia's Cellerica Stroll 🚶</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Midnight Bike Jump 🏍️</span><span class="v">Dec 4</span></li>
-            <li><span class="k">Bank Holdup at Gunpoint 💰</span><span class="v">Dec 4</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 5 — 5 clips</h3>
-          <p class="data-line">All five cut from Sat, Dec 5 — including two versions of the check-cashing holdup.</p>
-          <ul class="kv">
-            <li><span class="k">Check-Cashing Holdup 🔫</span><span class="v">Dec 5</span></li>
-            <li><span class="k">Check-Cashing Holdup 🔫</span><span class="v">Dec 5</span></li>
-            <li><span class="k">3-Star Night Drift 🚔</span><span class="v">Dec 5</span></li>
-            <li><span class="k">After the Hit Getaway 🚔</span><span class="v">Dec 5</span></li>
-            <li><span class="k">3-Star Highway Chase 🚔</span><span class="v">Dec 5</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 6 — 1 clip</h3>
-          <p class="data-line">One clip cut from Sun, Dec 6.</p>
-          <ul class="kv">
-            <li><span class="k">Dumpster Stakeout 🗑️</span><span class="v">Dec 6</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 11 — 1 clip</h3>
-          <p class="data-line">Cut from Fri, Dec 11.</p>
-          <ul class="kv">
-            <li><span class="k">Poolside Hit List 🏊</span><span class="v">5 views · Dec 11</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 14 — 2 clips</h3>
-          <p class="data-line">Both cut from Mon, Dec 14 — “When the heat is on, the President's gone 🚓.” View counts as of Dec 15.</p>
-          <ul class="kv">
-            <li><span class="k">Blood, Sweat &amp; Balconies 🩸</span><span class="v">1 view · Dec 14</span></li>
-            <li><span class="k">Closet, Blackout, Canopy Bed 🌙</span><span class="v">1 view · Dec 14</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 15 — 2 clips</h3>
-          <p class="data-line">Both cut from Tue, Dec 15 — “Vice City, We Outside 🌆.”</p>
-          <ul class="kv">
-            <li><span class="k">Deal Went Up in Flames 🔥</span><span class="v">6 views · Dec 15</span></li>
-            <li><span class="k">Elevator Pitch, Hood Edition 🛗</span><span class="v">4 views · Dec 15</span></li>
-          </ul>
-          <h3 style="margin-top:16px">From Dec 16 — 1 clip</h3>
-          <p class="data-line">The newest GTA VI clip on the channel, cut from Wed, Dec 16 — “Blicktivities 🤫🕵🏽👁️.”</p>
-          <ul class="kv">
-            <li><span class="k">Somebody Overcooked the Ride 🔥</span><span class="v">6 views · Dec 16</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- ================= LEONIDA FILE ================= -->
-      <section class="block" id="file" aria-label="The Leonida File">
-        <h2>The Leonida File</h2>
-        <p class="section-sub">Prez's actual GTA VI stats, from his own progress screens — current as of Nov 30, 2026 (GENERAL tab; Chapter 3, 100% Completion still locked). The verdict from the numbers: fencing runs the economy now — vehicles fenced is the top earner, the heat is up to 4 stars, and the money is banked, not blown.</p>
-        <div class="stat-grid">
-          <div class="stat-tile"><div class="v hot">$253,884</div><div class="k">Total earned — Chapter 3, as of Nov 30, 2026</div></div>
-          <div class="stat-tile"><div class="v">$65,930</div><div class="k">Vehicles fenced — the top earner, ahead of task rewards ($62,300)</div></div>
-          <div class="stat-tile"><div class="v">34:43</div><div class="k">Longest wanted duration (00:34:43) — 100 times wanted, 43 escapes</div></div>
-          <div class="stat-tile"><div class="v">$99,500</div><div class="k">Buckme Family Savings account deposits</div></div>
-          <div class="stat-tile"><div class="v">65</div><div class="k">Cars stolen — 51 vehicles hotwired</div></div>
-          <div class="stat-tile"><div class="v hot">13</div><div class="k">Total deaths — only 2 arrests in the whole run</div></div>
-        </div>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Money made</h3>
-            <div class="earn-row"><span>Vehicles fenced</span><div class="earn-bar"><span style="width:100%"></span></div><span class="amt">$65,930</span></div>
-            <div class="earn-row"><span>Task rewards</span><div class="earn-bar"><span style="width:95%"></span></div><span class="amt">$62,300</span></div>
-            <div class="earn-row"><span>Jewelry fenced</span><div class="earn-bar"><span style="width:57%"></span></div><span class="amt">$37,550</span></div>
-            <div class="earn-row"><span>Robbery take</span><div class="earn-bar"><span style="width:45%"></span></div><span class="amt">$29,570</span></div>
-            <div class="earn-row"><span>Narcotics fenced</span><div class="earn-bar"><span style="width:34%"></span></div><span class="amt">$22,260</span></div>
-            <ul class="kv" style="margin-top:8px">
-              <li><span class="k">Total earned</span><span class="v">$253,884</span></li>
-              <li><span class="k">Found in world</span><span class="v">$16,536</span></li>
-              <li><span class="k">Collectibles sold</span><span class="v">$11,770</span></li>
-              <li><span class="k">Looting</span><span class="v">$3,170</span></li>
-              <li><span class="k">Marked bills fenced</span><span class="v">$800</span></li>
-              <li><span class="k">Muggings</span><span class="v">$318</span></li>
-              <li><span class="k">Animals sold to Bret</span><span class="v">$0</span></li>
-              <li><span class="k">Buckme Family Savings account interest</span><span class="v">$0</span></li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Finances &amp; weapons</h3>
-            <ul class="kv">
-              <li><span class="k">Total spent</span><span class="v">$113,340</span></li>
-              <li><span class="k">Buckme Family Savings account deposits</span><span class="v">$99,500</span></li>
-              <li><span class="k">Total spent on weapons &amp; equipment</span><span class="v">$27,772</span></li>
-              <li><span class="k">Weapons</span><span class="v">$18,234</span></li>
-              <li><span class="k">Weapon mods</span><span class="v">$6,801</span></li>
-              <li><span class="k">Ammo</span><span class="v">$1,267</span></li>
-              <li><span class="k">Body armor</span><span class="v">$966</span></li>
-              <li><span class="k">Explosives</span><span class="v">$504</span></li>
-              <li><span class="k">Melee weapons</span><span class="v">$0</span></li>
-              <li><span class="k">Parachutes</span><span class="v">$0</span></li>
-            </ul>
-            <p style="color:var(--muted);margin:12px 0 0">Fencing beats missions: vehicles, jewelry, and narcotics together clear task rewards — and $99,500 of it is sitting in savings.</p>
-          </div>
-        </div>
-        <div class="grid-2" style="margin-top:16px">
-          <div class="card">
-            <h3>Wanted &amp; heat</h3>
-            <ul class="kv">
-              <li><span class="k">Crimes reported</span><span class="v">435</span></li>
-              <li><span class="k">Times wanted</span><span class="v">100</span></li>
-              <li><span class="k">Total wanted stars gained</span><span class="v">215</span></li>
-              <li><span class="k">1-star wanted levels evaded</span><span class="v">33</span></li>
-              <li><span class="k">2-star wanted levels evaded</span><span class="v">34</span></li>
-              <li><span class="k">3-star wanted levels evaded</span><span class="v">19</span></li>
-              <li><span class="k">4-star wanted levels evaded</span><span class="v">7</span></li>
-              <li><span class="k">5-star wanted levels evaded</span><span class="v">0</span></li>
-              <li><span class="k">Longest wanted duration</span><span class="v">00:34:43</span></li>
-              <li><span class="k">Time with a 6-star wanted level</span><span class="v">00:00:00 — never 6 stars</span></li>
-              <li><span class="k">Wanted stars lost</span><span class="v">182</span></li>
-              <li><span class="k">Escaped from cops</span><span class="v">43</span></li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Vehicle theft</h3>
-            <ul class="kv">
-              <li><span class="k">Cars stolen</span><span class="v">65</span></li>
-              <li><span class="k">Motorcycles stolen</span><span class="v">16</span></li>
-              <li><span class="k">Bicycles stolen</span><span class="v">4</span></li>
-              <li><span class="k">ATVs stolen</span><span class="v">4</span></li>
-              <li><span class="k">Watercraft stolen</span><span class="v">26</span></li>
-              <li><span class="k">Helicopters stolen</span><span class="v">1</span></li>
-              <li><span class="k">Planes stolen</span><span class="v">2</span></li>
-              <li><span class="k">Cop vehicles stolen</span><span class="v">1</span></li>
-              <li><span class="k">Cars jacked</span><span class="v">14</span></li>
-              <li><span class="k">Vehicles stolen by breaking in</span><span class="v">8</span></li>
-              <li><span class="k">Vehicles stolen with slim jim</span><span class="v">14</span></li>
-              <li><span class="k">Vehicles hotwired</span><span class="v">51</span></li>
-            </ul>
-          </div>
-        </div>
-        <div class="grid-2" style="margin-top:16px">
-          <div class="card">
-            <h3>Deaths &amp; losses</h3>
-            <ul class="kv">
-              <li><span class="k">Total arrests</span><span class="v">2</span></li>
-              <li><span class="k">Total deaths</span><span class="v">13</span></li>
-              <li><span class="k">Deaths by combat</span><span class="v">12</span></li>
-              <li><span class="k">Deaths by falling</span><span class="v">1</span></li>
-              <li><span class="k">Deaths by traffic</span><span class="v">1</span></li>
-              <li><span class="k">Deaths by explosion</span><span class="v">0</span></li>
-              <li><span class="k">Deaths by fire</span><span class="v">0</span></li>
-              <li><span class="k">Deaths by drowning</span><span class="v">0</span></li>
-              <li><span class="k">Longest fall survived</span><span class="v">24 FT</span></li>
-              <li><span class="k">Shocked by cops</span><span class="v">1</span></li>
-              <li><span class="k">Total pocket cash lost</span><span class="v">$9,951</span></li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Prez's favorites — the official record</h3>
-            <ul class="kv">
-              <li><span class="k">Radio station</span><span class="v">V-ROCK</span></li>
-              <li><span class="k">Weapon</span><span class="v">Duke 1922</span></li>
-              <li><span class="k">Overall vehicle</span><span class="v">Maibatsu Penumbra</span></li>
-              <li><span class="k">Land vehicle</span><span class="v">Maibatsu Penumbra</span></li>
-              <li><span class="k">Watercraft</span><span class="v">Lure Predator L35P</span></li>
-              <li><span class="k">Aircraft</span><span class="v">Mammoth Dodo</span></li>
-              <li><span class="k">Exercise</span><span class="v">Bench press</span></li>
-              <li><span class="k">Food</span><span class="v">Apple</span></li>
-              <li><span class="k">Drink</span><span class="v">Rainé water</span></li>
-              <li><span class="k">Alcoholic drink</span><span class="v">Pindayho beer</span></li>
-              <li><span class="k">Most visited locations</span><span class="v">Ammu-Nation / Chuck's Tackle &amp; Shot</span></li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= COMING UP ================= -->
-      <section class="block" id="coming-up" aria-label="Coming Up">
-        <div class="card">
-          <h2>Coming Up</h2>
-          <ul class="kv">
-            <li><span class="k">Next stream</span><span class="v">Wed, Dec 23, 2026 — 8–11 PM CT</span></li>
-            <li><span class="k">Then</span><span class="v">Thu, Dec 24, 2026 — 8–11 PM CT</span></li>
-            <li><span class="k">After that</span><span class="v">Wed, Dec 30, 2026 — 8–11 PM CT</span></li>
-            <li><span class="k">Weekly transmission</span><span class="v">Hood President: GTA VI — Wed &amp; Thu, 8–11 PM CT</span></li>
-            <li><span class="k">Affiliate finish line</span><span class="v">19/25 followers — 6 follows to unlock Affiliate</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- ================= JOIN ================= -->
-      <section class="block" id="join" aria-label="Join the Hood Investigation Team">
-        <h2>Join the Investigation</h2>
-        <p class="section-sub">HIT lives on more than one platform. Pull up wherever you already are — and if you run GTA VI on PS5, the crew tag is below.</p>
-        <div class="join-grid">
-          <a class="join-card" href="https://www.twitch.tv/1sthoodpresident" target="_blank" rel="noopener">
-            <span class="name">Twitch</span><span class="handle">1stHoodPresident</span>
-            <span class="desc">The Wed &amp; Thu transmission, 8–11 PM CT. Follow for the Affiliate push.</span>
-          </a>
-          <a class="join-card" href="https://discord.gg/EMGt27Pej" target="_blank" rel="noopener">
-            <span class="name">Discord — The Dojo</span><span class="handle">discord.gg/EMGt27Pej</span>
-            <span class="desc">The community room. Clips, stream talk, and everything off-air.</span>
-          </a>
-          <a class="join-card" href="https://x.com/1stHoodPrezi" target="_blank" rel="noopener">
-            <span class="name">X</span><span class="handle">@1stHoodPrezi</span>
-            <span class="desc">Stream announcements and Vice City dispatches.</span>
-          </a>
-          <a class="join-card" href="https://www.tiktok.com/@firsthoodpresident" target="_blank" rel="noopener">
-            <span class="name">TikTok</span><span class="handle">@firsthoodpresident</span>
-            <span class="desc">Clips and promos — the 27-minute chase deserves one.</span>
-          </a>
-          <a class="join-card" href="https://www.youtube.com/@kcook2026" target="_blank" rel="noopener">
-            <span class="name">YouTube</span><span class="handle">@kcook2026</span>
-            <span class="desc">VODs and longer cuts from the Leonida run.</span>
-          </a>
-          <div class="join-card">
-            <span class="name">PSN — GTA VI Crew</span><span class="handle">HoodFBIAgent</span>
-            <span class="desc">Add Prez on PlayStation to run with the crew in Leonida.</span>
-            <button class="chip-btn" type="button" id="copyPsn" style="margin-top:10px">Copy PSN ID</button>
-            <span class="desc" id="copyNote" aria-live="polite"></span>
-          </div>
-        </div>
-      </section>
     </main>
-
-    <footer>
-      <div class="wrap">
-        Hood Investigation Team · Hood President: GTA VI streams Wed &amp; Thu 8–11 PM CT from Chicago to Vice City. Numbers current as of Dec 18, 2026. HIT is a streaming &amp; entertainment crew — the investigation is the bit, the community is real.
-      </div>
-    </footer>
 
     <!-- ================= BOTTOM TAB BAR (phones) ================= -->
     <nav class="tabbar" aria-label="Quick sections">
       <a href="#watch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.2 9.4v5.2l4.6-2.6z" fill="currentColor" stroke="none"/></svg>Watch</a>
       <a href="#scores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5.5h14M5 10.5h14M5 15.5h9"/><circle cx="18.4" cy="15.5" r="1.4" fill="currentColor" stroke="none"/></svg>Scores</a>
-      <a href="#play"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.3" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.3" fill="currentColor" stroke="none"/></svg>Play</a>
-      <a href="#affiliate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 20v-6M11 20V8M17 20v-9"/></svg>Affiliate</a>
-      <a href="#join"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.6 20c.6-3.4 2.7-5.1 5.4-5.1s4.8 1.7 5.4 5.1"/><circle cx="17.2" cy="9" r="2.5"/><path d="M15.8 14.6c2.2.3 4 1.9 4.6 4.9"/></svg>Join</a>
     </nav>
 
     <script>
@@ -1594,7 +942,7 @@
         var posts = [
           { who: "HIT Dispatch", text: "Welcome to the Dojo Wall. Stream's Wed & Thu at 8 PM CT — drop your callsign and say what's up.", likes: 0 },
           { who: "HIT Dispatch", text: "Nov 22 recap: 1h 53m live, closed with 5 in the room, and the 27:27 chase is still the clip to beat.", likes: 0 },
-          { who: "HIT Dispatch", text: "Open case for the crew: Prez has never robbed a single store in Leonida. Vote in Wednesday's Run and settle it.", likes: 0 }
+          { who: "HIT Dispatch", text: "Open case for the crew: Prez has never robbed a single store in Leonida. Bring it up in chat Wednesday and settle it.", likes: 0 }
         ];
         function makePost(post) {
           var li = document.createElement("li"); li.className = "wall-item";
@@ -1643,74 +991,6 @@
             }
           });
         });
-
-        /* ---------- Community polls (per-visit tallies) ---------- */
-        document.querySelectorAll("[data-cpoll]").forEach(function (box) {
-          var btns = Array.prototype.slice.call(box.querySelectorAll("[data-cpoll-opt]"));
-          var counts = btns.map(function () { return 0; });
-          var voted = false;
-          var note = box.querySelector(".cpoll-note");
-          btns.forEach(function (btn, i) {
-            btn.addEventListener("click", function () {
-              if (voted) return;
-              voted = true; counts[i]++;
-              var total = counts.reduce(function (a, b) { return a + b; }, 0);
-              btns.forEach(function (b, j) {
-                b.disabled = true;
-                var pct = total ? Math.round((counts[j] / total) * 100) : 0;
-                b.querySelector(".fill").style.width = pct + "%";
-                b.querySelector(".pct").textContent = pct + "% \u00B7 " + counts[j] + (counts[j] === 1 ? " vote" : " votes");
-                if (j === i) b.classList.add("picked");
-              });
-              if (note) note.textContent = "Vote counted. Bring it to the 8 PM stream \u2014 the people decide.";
-            });
-          });
-        });
-
-        /* ---------- Vice City Bingo (this visit only) ---------- */
-        (function () {
-          var grid = document.getElementById("bingoGrid");
-          if (!grid) return;
-          var cells = Array.prototype.slice.call(grid.querySelectorAll(".bingo-cell"));
-          var note = document.getElementById("bingoNote");
-          var lines = [];
-          var r, c, i;
-          for (r = 0; r < 5; r++) lines.push([r * 5, r * 5 + 1, r * 5 + 2, r * 5 + 3, r * 5 + 4]);
-          for (c = 0; c < 5; c++) lines.push([c, c + 5, c + 10, c + 15, c + 20]);
-          lines.push([0, 6, 12, 18, 24]); lines.push([4, 8, 12, 16, 20]);
-          function marked(idx) { return cells[idx].classList.contains("marked") || cells[idx].classList.contains("free"); }
-          function check() {
-            cells.forEach(function (cell) { cell.classList.remove("win"); });
-            var won = null;
-            lines.forEach(function (line) {
-              if (line.every(marked)) {
-                won = line;
-                line.forEach(function (idx) { cells[idx].classList.add("win"); });
-              }
-            });
-            var count = cells.filter(function (cell) { return cell.classList.contains("marked"); }).length;
-            if (won) note.textContent = "BINGO! Full line — call it in chat and claim your shout-out.";
-            else if (count) note.textContent = count + (count === 1 ? " square" : " squares") + " marked — keep watching, a line is coming.";
-            else note.textContent = "Card is live — the free space is already yours.";
-          }
-          cells.forEach(function (cell) {
-            if (cell.classList.contains("free")) return;
-            cell.setAttribute("aria-pressed", "false");
-            cell.addEventListener("click", function () {
-              var on = cell.classList.toggle("marked");
-              cell.setAttribute("aria-pressed", on ? "true" : "false");
-              check();
-            });
-          });
-          var reset = document.getElementById("bingoReset");
-          if (reset) reset.addEventListener("click", function () {
-            cells.forEach(function (cell) {
-              cell.classList.remove("marked", "win");
-              if (!cell.classList.contains("free")) cell.setAttribute("aria-pressed", "false");
-            });
-            check();
-          });
-        })();
 
         /* ---------- Ocean sounds (generated surf — Web Audio, starts on tap) ---------- */
         var oceanBtn = document.getElementById("oceanBtn");
@@ -1840,15 +1120,6 @@
         if (phoneLandscape.addEventListener) phoneLandscape.addEventListener("change", onRotate);
         else if (phoneLandscape.addListener) phoneLandscape.addListener(onRotate);
 
-        /* ---------- Copy PSN ---------- */
-        var copyNote = document.getElementById("copyNote");
-        document.getElementById("copyPsn").addEventListener("click", function () {
-          var id = "HoodFBIAgent";
-          function done(ok) { copyNote.textContent = ok ? "Copied — see you in Leonida." : "Copy it manually: " + id; }
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(id).then(function () { done(true); }, function () { done(false); });
-          } else { done(false); }
-        });
       })();
     </script>
   </body>
